@@ -30,3 +30,19 @@ for record in records:
 
 print("Successful logins:", successful)
 print("Failed logins:", failed)
+# Track failed login attempts by username
+failed_by_user = {}
+
+for record in records:
+    if record["status"] == "failed":
+        username = record["username"]
+
+        if username in failed_by_user:
+            failed_by_user[username] += 1
+        else:
+            failed_by_user[username] = 1
+
+print("\nFailed attempts by username:")
+
+for username, count in failed_by_user.items():
+    print(username, ":", count)
