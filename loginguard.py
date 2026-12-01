@@ -68,4 +68,25 @@ print("\nFailed attempts by IP address:")
 
 for ip, count in failed_by_ip.items():
     print(ip, ":", count)
-     
+ # Display security summary report
+suspicious_count = 0
+
+for count in failed_by_user.values():
+    if count >= 3:
+        suspicious_count += 1
+
+failure_rate = 0
+
+if len(records) > 0:
+    failure_rate = (failed / len(records)) * 100
+
+print("\n--- Security Summary Report ---")
+print("Total login attempts:", len(records))
+print("Failed login rate:", round(failure_rate, 2), "%")
+print("Suspicious accounts:", suspicious_count)
+
+if suspicious_count > 0:
+    print("Security status: Suspicious activity detected")
+else:
+    print("Security status: No suspicious activity detected")
+        
