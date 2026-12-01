@@ -18,3 +18,15 @@ records = read_login_records("login_records.csv")
 
 print("Welcome to LoginGuard")
 print("Total login records:", len(records))
+# Count successful and failed login attempts
+successful = 0
+failed = 0
+
+for record in records:
+    if record["status"] == "success":
+        successful += 1
+    elif record["status"] == "failed":
+        failed += 1
+
+print("Successful logins:", successful)
+print("Failed logins:", failed)
