@@ -17,15 +17,15 @@
 
 ### Week 2: Initial Python Development
 
-- [ ] Create a CSV file with fictional login records. (@Cammyles5)
-- [ ] Write a Python function to read the CSV file. (@Cammyles5)
-- [ ] Count successful and failed login attempts. (@Cammyles5)
-- [ ] Track failed attempts by username. (@Cammyles5)
-- [ ] Flag accounts with three or more failed attempts. (@Cammyles5)
-- [ ] Display a summary of login activity. (@Cammyles5)
-- [ ] Test the program using sample data. (@Cammyles5)
-- [ ] Fix errors and document results. (@Cammyles5)
-- [ ] Commit and push Python code to GitHub. (@Cammyles5)
+- [x] Create a CSV file with fictional login records. (@Cammyles5)
+- [x] Write a Python function to read the CSV file. (@Cammyles5)
+- [x] Count successful and failed login attempts. (@Cammyles5)
+- [x] Track failed attempts by username. (@Cammyles5)
+- [x] Flag accounts with three or more failed attempts. (@Cammyles5)
+- [x] Display a summary of login activity. (@Cammyles5)
+- [x] Test the program using sample data. (@Cammyles5)
+- [x] Fix errors and document results. (@Cammyles5)
+- [x] Commit and push Python code to GitHub. (@Cammyles5)
 
 ## Future Improvements
 
