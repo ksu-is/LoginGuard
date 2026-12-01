@@ -46,3 +46,9 @@ print("\nFailed attempts by username:")
 
 for username, count in failed_by_user.items():
     print(username, ":", count)
+ # Flag accounts with three or more failed attempts
+print("\nSuspicious accounts:")
+
+for username, count in failed_by_user.items():
+    if count >= 3:
+        print("ALERT:", username, "-", count, "failed attempts")   
