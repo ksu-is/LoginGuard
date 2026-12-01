@@ -9,11 +9,11 @@
 - [x] Create public project repository. (@Cammyles5)
 - [x] Add MIT License. (@Cammyles5)
 - [x] Create project README.md. (@Cammyles5)
-- [ ] Create project roadmap. (@Cammyles5)
-- [ ] Find and evaluate a related login analysis repository. (@Cammyles5)
-- [ ] Review the related repository's README. (@Cammyles5)
-- [ ] Clone and test the related repository. (@Cammyles5)
-- [ ] Document testing results and any issues. (@Cammyles5)
+- [x] Create project roadmap. (@Cammyles5)
+- [x] Find and evaluate a related login analysis repository. (@Cammyles5)
+- [x] Review the related repository's README. (@Cammyles5)
+- [x] Clone and test the related repository. (@Cammyles5)
+- [x] Document testing results and any issues. (@Cammyles5)
 
 ### Week 2: Initial Python Development
 
