@@ -52,3 +52,20 @@ print("\nSuspicious accounts:")
 for username, count in failed_by_user.items():
     if count >= 3:
         print("ALERT:", username, "-", count, "failed attempts")   
+       # Track failed login attempts by IP address
+failed_by_ip = {}
+
+for record in records:
+    if record["status"] == "failed":
+        ip = record["ip_address"]
+
+        if ip in failed_by_ip:
+            failed_by_ip[ip] += 1
+        else:
+            failed_by_ip[ip] = 1
+
+print("\nFailed attempts by IP address:")
+
+for ip, count in failed_by_ip.items():
+    print(ip, ":", count)
+     
